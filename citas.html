@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gestión de Citas — MediCitas</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo"><svg width="36" height="36" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#ffffff"/><path d="M24 12v24M12 24h24" stroke="#2b9bd4" stroke-width="2.5"/></svg></div><div><h1>MediCitas</h1><div class="note">Gestión de Citas</div></div></div>
+    <nav class="nav"><a href="index.html">Inicio</a><a href="citas.html">Citas</a><a href="registro.html">Registro</a><a href="login.html">Iniciar sesión</a><a href="contacto.html">Contacto</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="card" style="max-width:760px;margin:auto">
+      <h2>Agendar una nueva cita</h2>
+      <p class="note">Selecciona médico, especialidad, fecha y hora.</p>
+
+      <form method="get" action="citas.html#confirmBox">
+        <label for="med">Médico</label>
+        <select id="med" name="medico" class="input" required>
+          <option value="">Selecciona un médico</option>
+          <option value="d1">Dr. Ricael Palacios — Pediatría</option>
+          <option value="d2">Dr. Christian Angelone — Medicina General</option>
+          <option value="d3">Dr. Jesus Ortega — Dermatologo</option>
+        </select>
+
+        <label for="esp">Especialidad</label>
+        <input id="esp" name="especialidad" class="input" placeholder="Ej: Pediatría">
+
+        <div class="row">
+          <div>
+            <label>Fecha</label>
+            <input type="date" name="fecha" class="input" required>
+          </div>
+          <div>
+            <label>Hora</label>
+            <input type="time" name="hora" class="input" required>
+          </div>
+        </div>
+
+        <label>Motivo (opcional)</label>
+        <textarea name="motivo" rows="3" class="input"></textarea>
+
+        <div style="margin-top:10px;display:flex;gap:12px;align-items:center">
+          <!-- envia a la misma página con ancla; :target mostrará confirm -->
+          <button class="btn" type="submit">Confirmar cita</button>
+          <a class="btn ghost" href="index.html">Volver</a>
+        </div>
+      </form>
+
+      <h3 style="margin-top:18px">Agenda rápida (últimas)</h3>
+      <table class="table">
+        <thead><tr><th>Fecha</th><th>Hora</th><th>Médico</th><th>Estado</th></tr></thead>
+        <tbody>
+          <tr><td>2025-11-15</td><td>09:00</td><td>Dr. Christian Angelone</td><td><span class="pill">Agendada</span></td></tr>
+          <tr><td>2025-11-20</td><td>15:30</td><td>Dr. Ricael Palacios</td><td><span class="pill">Agendada</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- confirm box: se muestra al apuntar a #confirmBox -->
+  <div id="confirmBox" role="dialog" aria-labelledby="confirmTitle">
+    <div style="display:flex;flex-direction:column;align-items:center">
+      <div class="confirm-emoji">✅</div>
+      <h3 id="confirmTitle">Cita registrada</h3>
+      <p class="note">Tu cita ha sido registrada correctamente.</p>
+      <a class="btn" href="paciente.html" style="margin-top:12px">Ir a mi panel</a>
+      <a class="note" href="citas.html" style="margin-top:8px">Cerrar</a>
+    </div>
+  </div>
+
+  <footer class="footer"><div class="note"></div></footer>
+</body>
+</html>

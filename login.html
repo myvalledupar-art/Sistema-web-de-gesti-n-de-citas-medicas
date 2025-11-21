@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iniciar sesión — MediCitas</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo"><svg width="36" height="36" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#ffffff"/><path d="M24 12v24M12 24h24" stroke="#2b9bd4" stroke-width="2.5"/></svg></div><div><h1>MediCitas</h1><div class="note">Acceso</div></div></div>
+    <nav class="nav"><a href="index.html">Inicio</a><a href="citas.html">Citas</a><a href="registro.html">Registro</a><a href="login.html">Iniciar sesión</a><a href="contacto.html">Contacto</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="card" style="max-width:640px;margin:auto">
+      <h2>Iniciar sesión</h2>
+      <p class="note">Inicia sesion si ya tienes una cuenta.</p>
+
+      <form method="get" action="#">
+        <label for="lemail">Correo</label>
+        <input id="lemail" name="email" class="input" type="email" required placeholder="correo@ejemplo.com">
+        <label for="lpass">Contraseña</label>
+        <input id="lpass" name="password" class="input" type="password" required placeholder="Contraseña">
+
+        <div style="display:flex;align-items:center;gap:12px;margin-top:8px">
+          <button class="btn" type="submit">Entrar</button>
+          <a class="note" href="registro.html">Crear cuenta</a>
+          <a class="note" href="#">¿Olvidaste tu contraseña?</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="note"></div></footer>
+</body>
+</html>

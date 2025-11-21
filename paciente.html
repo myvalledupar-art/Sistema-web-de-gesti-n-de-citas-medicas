@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel — Paciente</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo"><svg width="36" height="36" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#ffffff"/><path d="M24 12v24M12 24h24" stroke="#2b9bd4" stroke-width="2.5"/></svg></div><div><h1>MediCitas</h1><div class="note">Panel del Paciente</div></div></div>
+    <nav class="nav"><a href="index.html">Inicio</a><a href="citas.html">Citas</a><a href="registro.html">Registro</a><a href="login.html">Iniciar sesión</a><a href="contacto.html">Contacto</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <h2></h2>
+          <div class="note">Paciente • correo@ejemplo.com</div>
+        </div>
+        <div>
+          <a class="btn ghost" href="index.html">Cerrar sesión</a>
+        </div>
+      </div>
+
+      <h3 style="margin-top:16px">Próximas citas</h3>
+      <table class="table">
+        <thead><tr><th>Fecha</th><th>Hora</th><th>Médico</th><th>Especialidad</th><th>Estado</th><th>Acciones</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>2025-11-15</td>
+            <td>09:00</td>
+            <td>Dr. Ricael Palacios</td>
+            <td>Pediatría</td>
+            <td><span class="pill">Agendada</span></td>
+            <td><a class="btn ghost" href="citas.html">Reprogramar</a> <a class="btn secondary" href="#">Cancelar</a></td>
+          </tr>
+          <tr>
+            <td>2025-12-01</td>
+            <td>11:30</td>
+            <td>Dr. Christian Angelone</td>
+            <td>Medicina General</td>
+            <td><span class="pill" style="background:#fff7ed;color:#d97706">Pendiente</span></td>
+            <td><a class="btn ghost" href="citas.html">Reprogramar</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:18px;display:flex;gap:12px">
+        <a class="btn" href="citas.html">Agendar nueva cita</a>
+        <a class="btn ghost" href="contacto.html">Contactar clínica</a>
+      </div>
+
+      <h3 style="margin-top:18px">Historial</h3>
+      <div class="card note">03-09-2024 • 10:00 — Consulta (Ginecología) — Atendida</div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="note">Panel visual — requiere integración para actuar sobre datos reales.</div></footer>
+</body>
+</html>
